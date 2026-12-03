@@ -81,3 +81,7 @@ creates when it starts.
 - Setup and the scan: `SETUP.md`
 
 See the Lab 13 handout on the course page for the milestones you show a TA.
+
+## Tools used
+
+Claude Code (desktop app, Code tab, v2.1.334) with Claude Opus 5.5 (`claude-opus-5-5`).
